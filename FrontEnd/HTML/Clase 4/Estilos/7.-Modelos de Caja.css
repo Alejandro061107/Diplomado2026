@@ -1,0 +1,34 @@
+.celeste{
+    background-color: #66faff;
+    height: 150px;
+    width: 150px;
+    margin-left: 45%;
+}
+
+.gris{
+    background-color: #808080;
+    height: 40%;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.morado{
+    background-color: #c000ff;
+    height: 20%;
+    width: 45%;
+    margin-left: 25%;
+    padding: 30px;
+    margin-top: -16px
+}
+
+.negro{
+    background-color: #000;
+    height: 70%;
+    width: 45%;
+    margin-left: 25%;
+    margin-top: 80px;
+    color: #fff;
+}
+.borde{
+    border: 5px solid #c000ff
+}

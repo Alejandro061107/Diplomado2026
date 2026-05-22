@@ -1,0 +1,32 @@
+.Celeste{
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris{
+    background-color: #808080;
+    width: 150px;
+    height: 150px;
+}
+
+.morado{
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+.no-visualizar{
+    display: none;
+}
+
+.visualizar-en-linea{
+    display: inline;
+}
+
+.visualizar-en-bloque{
+    display: block;
+}
+
+.visualizar-en-linea-bloque{
+    display: inline-block;
+}

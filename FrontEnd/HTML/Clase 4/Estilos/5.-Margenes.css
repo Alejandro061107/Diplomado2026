@@ -1,0 +1,22 @@
+.celeste{
+    background-color: #66faff;
+}
+
+.gris{
+    background-color: #808080;
+}
+
+.morado{
+    background-color: #c000ff;
+}
+
+/*El margen (Margin) es el espacio invisible que queda fuera del borde un elemento.
+Su funcion principal es separar a un elemento de sus vecions (otros botones, textos o contenedores) */
+
+.margen{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin: 50px;
+    /* margin: 50px; */
+}

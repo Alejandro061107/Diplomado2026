@@ -1,0 +1,18 @@
+.cabecera{
+    background-color: green;
+    text-align: center;
+    height: 120px;
+    padding: 50px;
+}
+
+.imagen{
+    background-color: red;
+    text-align: center;
+    height: 550px;
+    padding: 260px;
+}
+
+.noticia{
+    background: blue;
+}
+
